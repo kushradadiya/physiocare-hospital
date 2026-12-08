@@ -1,6 +1,6 @@
 # PhysioCare — Advanced Physiotherapy & Rehabilitation Hospital Management System
 
-> 🌐 **Live 3D Web App:** [https://physiocare-hospital.kushradadiya.workers.dev](https://physiocare-hospital.kushradadiya.workers.dev)
+> 🌐 **Live Web App:** [https://physiocare-hospital.kushradadiya.workers.dev](https://physiocare-hospital.kushradadiya.workers.dev)
 
 Fullstack Clinic Management application built with React, Vite, Three.js 3D Rehab Lab, Framer Motion, Express.js, and Firebase Cloud Firestore (with automatic resilient persistent database fallback).
 
