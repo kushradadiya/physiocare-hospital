@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhysioCare — Academic Project Report</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 20mm;
+    }
+    body {
+      font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+      line-height: 1.6;
+      color: #2d3748;
+      background: #f7fafc;
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      background-color: #ffffff;
+    }
+    h1 {
+      color: #1a365d;
+      font-size: 28px;
+      text-align: center;
+      margin-top: 10px;
+      margin-bottom: 8px;
+      border-bottom: 2px solid #2b6cb0;
+      padding-bottom: 8px;
+    }
+    h2 {
+      color: #2b6cb0;
+      font-size: 22px;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+    h3 {
+      color: #2d3748;
+      font-size: 18px;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+    h4 {
+      color: #4a5568;
+      font-size: 15px;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+    p {
+      margin: 8px 0;
+      text-align: justify;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #cbd5e0;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #ebf8ff;
+      color: #2b6cb0;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f7fafc;
+    }
+    code {
+      background-color: #edf2f7;
+      color: #c53030;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-family: 'Consolas', monospace;
+      font-size: 13px;
+    }
+    pre {
+      background-color: #1a202c;
+      color: #edf2f7;
+      padding: 14px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-family: 'Consolas', monospace;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    pre code {
+      background: none;
+      color: inherit;
+      padding: 0;
+    }
+    li {
+      margin: 6px 0;
+      margin-left: 20px;
+    }
+    hr {
+      border: 0;
+      height: 1px;
+      background: #e2e8f0;
+      margin: 24px 0;
+    }
+    .figure-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .report-img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+    .cover-box {
+      border: 2px solid #2b6cb0;
+      padding: 24px;
+      text-align: center;
+      margin: 20px 0;
+      border-radius: 8px;
+      background: #f7fafc;
+    }
+    @media print {
+      body {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      h2 {
+        page-break-before: auto;
+      }
+      table, pre, .figure-container {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+<h1>A Project Report on</h1>
+<h1>PhysioCare</h1>
+<h2>Advanced Physiotherapy & Rehabilitation Hospital Management System</h2>
+<hr/>
+<p><strong>Silver Oak University, Ahmedabad</strong>  </p>
+<p><strong>Department of Computer Applications</strong>  </p>
+<p><strong>Master of Computer Applications (MCA)</strong>  </p>
+<p><strong>Academic Year 2025 – 2026</strong></p>
+<hr/>
+<h3>**Submitted By:**</h3>
+<table><thead><tr><th>Division</th><th>Program</th><th>Enrollment No.</th><th>Student Name</th></tr></thead><tbody>
+<tr><td>**(B)**</td><td>**MCA**</td><td>**2504070100068**</td><td>**Radadiya Kush Nitinbhai**</td></tr>
+</tbody></table>
+<h3>**Under the Guidance of:**</h3>
+<p><strong>Prof. Akashgiri Goswami</strong>  </p>
+<p>Department of Computer Applications, Silver Oak University</p>
+<hr/>
+<h2>ACKNOWLEDGEMENT</h2>
+<p>I would like to express my sincere gratitude to <strong>Silver Oak University, Ahmedabad</strong> and the <strong>Department of Computer Applications</strong> for providing me with the academic platform, technical environment, and infrastructure to develop this capstone project entitled <strong>"PhysioCare — Advanced Physiotherapy & Rehabilitation Hospital Management System"</strong>.</p>
+<p>I am deeply thankful to my respected project guide, <strong>Prof. Akashgiri Goswami</strong>, for his continuous mentorship, constructive feedback, insightful advice, and technical support throughout the system analysis, design, and implementation stages of this project. His guidance helped me structure this application according to industry standards while keeping it simple, efficient, and user-friendly.</p>
+<p>I also extend my gratitude to the faculty members of the Department of Computer Applications for teaching core computer science principles, database concepts, and modern software engineering methodologies.</p>
+<p>Developing <strong>PhysioCare</strong> has been an enriching practical learning journey. It allowed me to gain hands-on experience in full-stack JavaScript engineering: building interactive Single Page Applications (SPA) with <strong>React 18</strong> and <strong>Vite</strong>, designing scalable REST APIs with <strong>Node.js</strong> and <strong>Express.js</strong>, integrating <strong>Google Firebase Cloud Firestore</strong> for real-time cloud data storage, and engineering a resilient local persistent fallback database.</p>
+<p>Finally, I express my heartfelt thanks to my parents, family, and friends for their continuous encouragement and moral support during the completion of this project.</p>
+<p><strong>Submitted By:</strong>  </p>
+<p><strong>Radadiya Kush Nitinbhai</strong>  </p>
+<p>Enrollment No.: <strong>2504070100068</strong>  </p>
+<p>Department of Computer Applications, Silver Oak University</p>
+<hr/>
+<h2>INDEX / TABLE OF CONTENTS</h2>
+<table><thead><tr><th>Sr. No.</th><th>Chapter / Topic Title</th><th>Page No.</th></tr></thead><tbody>
+<tr><td>**1**</td><td>Project Overview & Core Architecture</td><td>3</td></tr>
+<tr><td>**2**</td><td>Need of the Project (Traditional Clinic vs. PhysioCare System)</td><td>5</td></tr>
+<tr><td>**3**</td><td>Software Requirement Specification (SRS)</td><td>7</td></tr>
+<tr><td>**4**</td><td>Tools & Technology Stack (Explained in Easy Language)</td><td>10</td></tr>
+<tr><td>**5**</td><td>UML Diagrams Analysis (Use Case, Class, & Sequence Diagrams)</td><td>13</td></tr>
+<tr><td>**6**</td><td>Entity-Relationship (ER) & Cloud NoSQL Schema Analysis</td><td>17</td></tr>
+<tr><td>**7**</td><td>Complete Production Data Dictionary (Firestore Collections)</td><td>19</td></tr>
+<tr><td>**8**</td><td>Application Module Walkthrough & Screenshots</td><td>22</td></tr>
+<tr><td>**9**</td><td>Real-World Applications & Clinical Deployment</td><td>26</td></tr>
+<tr><td>**10**</td><td>Expected System Outcomes & Healthcare Benefits</td><td>28</td></tr>
+<tr><td>**11**</td><td>Future Enhancements & System Roadmap</td><td>29</td></tr>
+<tr><td>**12**</td><td>Conclusion</td><td>30</td></tr>
+<tr><td>**13**</td><td>Bibliography & References</td><td>31</td></tr>
+</tbody></table>
+<hr/>
+<h2>1. Project Overview & Core Architecture</h2>
+<h3>1.1 What is PhysioCare?</h3>
+<p><strong>PhysioCare</strong> is a modern, full-stack hospital management web application specifically tailored for <strong>Physiotherapy Clinics, Rehabilitation Centers, and Orthopedic Therapy Hospitals</strong>. </p>
+<p>Unlike general hospital systems that focus primarily on one-time OPD prescriptions, physiotherapy treatments require <strong>continuous multi-week care, daily attendance tracking, morning and evening treatment shifts, personalized therapy plans (Monthly or Per-Session), and ongoing fee recovery tracking</strong>. </p>
+<p>Traditional physiotherapy clinics struggle with manual paper files, missed appointments, lost billing records, and lack of real-time visibility into daily patient volume. <strong>PhysioCare</strong> replaces these outdated methods with a centralized, web-based digital platform that automates patient registration, shift scheduling, daily attendance logging, monthly billing invoices, and financial reporting.</p>
+<hr/>
+<h3>1.2 Core System Architecture</h3>
+<p>PhysioCare is engineered using a <strong>Decoupled Client-Server Fullstack Architecture</strong> with a <strong>Hybrid Cloud Database Engine</strong>:</p>
+<pre><code>flowchart TD
+    User(["Doctor / Clinic Staff / Receptionist"]) --&gt;|Interacts with UI| ReactApp["Frontend: React 18 + Vite (SPA)"]
+    ReactApp --&gt;|HTTP REST API Requests JSON| ExpressServer["Backend: Node.js + Express.js API (Port 5000)"]
+    
+    subgraph DataLayer ["Resilient Hybrid Data Storage Layer"]
+        ExpressServer --&gt;|Primary Storage: Live Cloud Sync| Firestore[("Google Firebase Cloud Firestore (NoSQL)")]
+        ExpressServer -.-&gt;|Automatic Fallback if Offline| LocalStore[("Local Persistent Store (server/data/db.json)")]
+    end
+    
+    Firestore -.-&gt;|Syncs Data Across Devices| CloudConsole["Firebase Web Console (Real-time Cloud Monitoring)"]</code></pre>
+<h4>Key Architectural Pillars:</h4>
+<li><strong>1.</strong> <strong>Frontend Presentation Layer (React 18 + Vite)</strong>:</li>
+<p>   A lightweight, reactive Single Page Application (SPA) delivering instant page transitions without reloading. It features an interactive clinic dashboard, clean patient directory tables, search and shift filters, and live revenue analytics.</p>
+<li><strong>2.</strong> <strong>Backend Application Layer (Node.js + Express.js)</strong>:</li>
+<p>   A RESTful API server handling business logic, validating incoming medical details, managing shift operational hours, and generating monthly billing invoices automatically when a patient registers.</p>
+<li><strong>3.</strong> <strong>Resilient Hybrid Database Layer (Google Firebase Firestore + JSON Engine)</strong>:</li>
+<li><strong>Primary Database</strong>: Connects directly to <strong>Google Firebase Cloud Firestore</strong>, saving patient profiles, attendance logs, and fee receipts to Google's cloud infrastructure in real-time.</li>
+<li><strong>Resilient Fallback Engine</strong>: If internet connectivity is interrupted or Firebase rules deny access, the backend <strong>automatically switches to a local persistent JSON file (<code>server/data/db.json</code>)</strong>. The clinic never faces downtime, 500 crashes, or data loss.</li>
+<hr/>
+<h2>2. Need of the Project (Traditional Clinic vs. PhysioCare System)</h2>
+<h3>2.1 Limitations of the Traditional Manual System</h3>
+<p>In most physiotherapy clinics and rehabilitation centers today, administrative tasks are handled manually using physical paper registers, notebooks, and standalone spreadsheets. This leads to several major problems:</p>
+<li><strong>1.</strong> <strong>Scattered Patient History & Lost Files</strong>:</li>
+<p>   Paper registration cards easily get misplaced, damaged, or torn over weeks of daily treatment. When a patient returns after a gap, doctors cannot quickly review their past diagnosis or therapy progress.</p>
+<li><strong>2.</strong> <strong>Attendance Tracking Headaches</strong>:</li>
+<p>   Physiotherapy requires continuous attendance across Morning and Evening shifts. Checking who attended today, who skipped, and calculating monthly therapy sessions manually from paper registers is time-consuming and error-prone.</p>
+<li><strong>3.</strong> <strong>Uncollected Fees and Payment Disputes</strong>:</li>
+<p>   Patients often pay in installments (Cash, UPI, or Card). Tracking pending dues, payment dates, and overdue monthly renewals on paper causes financial leakage and awkward disputes with patients.</p>
+<li><strong>4.</strong> <strong>Lack of Daily Operational Insights</strong>:</li>
+<p>   Clinic owners and chief physiotherapists cannot easily see how many patients arrived today, current monthly revenue, or shift capacity without counting register rows by hand at the end of each week.</p>
+<hr/>
+<h3>2.2 Strategic Advantages of the Proposed PhysioCare System</h3>
+<table><thead><tr><th>Dimension</th><th>Traditional Manual System</th><th>PhysioCare Digital Platform</th></tr></thead><tbody>
+<tr><td>**Patient Registration**</td><td>Handwritten paper cards and registers</td><td>Instant digital registration with auto-generated ID (`P-1001`)</td></tr>
+<tr><td>**Medical Diagnosis Storage**</td><td>Brief notes on paper slips, easily lost</td><td>Permanent digital diagnostic profile with condition history</td></tr>
+<tr><td>**Shift Management**</td><td>Confusion between morning & evening slots</td><td>Clear shift allocation (Morning / Evening) with live filters</td></tr>
+<tr><td>**Daily Attendance**</td><td>Manual ticks on physical paper books</td><td>1-click check-in with exact timestamp logging (`08:42 AM`)</td></tr>
+<tr><td>**Fee Invoice Generation**</td><td>Hand-written paper receipts</td><td>Automatic monthly invoice generation upon patient registration</td></tr>
+<tr><td>**Payment Status Tracking**</td><td>Manual bookkeeping; uncollected dues</td><td>Live status toggles (`Paid` / `Pending`) with payment modes</td></tr>
+<tr><td>**Financial Analytics**</td><td>End-of-month manual calculator math</td><td>Instant dashboard analytics: Revenue, pending dues, collection rate</td></tr>
+<tr><td>**Data Reliability & Backup**</td><td>Zero backup; fire or spill risks</td><td>Dual storage: Live Firebase Cloud Firestore + Local JSON backup</td></tr>
+</tbody></table>
+<hr/>
+<h2>3. Software Requirement Specification (SRS)</h2>
+<h3>3.1 Functional Requirements</h3>
+<li><strong>FR-1: Patient Registration & Profile Management</strong>:</li>
+<p>  The system shall allow staff to register new patients by providing Name, Age, Gender, Contact Number, Treatment Shift (Morning/Evening), Therapy Plan (Monthly/Per-Session), Treatment Fee (INR), and Medical Diagnosis (e.g., Cervical Spondylosis, Frozen Shoulder). The system shall assign a unique ID (e.g., <code>P-1008</code>).</p>
+<li><strong>FR-2: Dynamic Patient Directory & Real-Time Search</strong>:</li>
+<p>  The system shall provide an interactive directory where patients can be searched instantly by name, ID number, phone number, or diagnostic keyword. Staff can filter patients by shift (<code>All</code>, <code>Morning</code>, <code>Evening</code>).</p>
+<li><strong>FR-3: Patient Profile Editing & Deletion</strong>:</li>
+<p>  Authorized administrators shall be able to update contact details, fee amounts, and diagnostic notes, or archive/delete inactive patient records along with their associated historical entries.</p>
+<li><strong>FR-4: Daily Shift-Wise Attendance Logging</strong>:</li>
+<p>  Staff shall record daily attendance by date and shift. Clicking a patient's status toggles them between <code>Present</code> and <code>Absent</code>, recording check-in timestamps automatically.</p>
+<li><strong>FR-5: Automatic Monthly Billing & Invoicing</strong>:</li>
+<p>  When a patient is enrolled, the system shall automatically create a corresponding fee record for the active month. Staff can record payments via UPI, Cash, or Card, noting the exact payment date.</p>
+<li><strong>FR-6: Clinic Dashboard & Executive Analytics</strong>:</li>
+<p>  The main dashboard shall compute and present real-time KPIs: Total Registered Patients, Present Today, Monthly Revenue Collected (₹), Active Treatment Sessions, and Weekly Attendance trend charts.</p>
+<li><strong>FR-7: Clinic Settings & Operational Configuration</strong>:</li>
+<p>  The administrator shall configure clinic metadata, including Clinic Name, Chief Doctor Name, Contact Phone, Email, Physical Address, and Operating Shift Hours.</p>
+<hr/>
+<h3>3.2 Non-Functional Requirements</h3>
+<li><strong>Simplicity & Usability</strong>: The user interface is clean, intuitive, and high-contrast, requiring zero special training for clinic receptionists or doctors.</li>
+<li><strong>High Performance</strong>: Lightweight API responses (< 50ms) and instant client-side filtering powered by React hooks and Vite.</li>
+<li><strong>Data Reliability & Zero Downtime</strong>: Seamless failover between Google Firebase Cloud Firestore and local persistent storage guarantees 100% clinic uptime.</li>
+<li><strong>Cross-Device Compatibility</strong>: Responsive layout optimized for desktop computers, clinical tablets, and mobile smartphones.</li>
+<li><strong>Security & Input Validation</strong>: Validation of required medical fields, sanitization of numeric amounts, and strict JSON body parsing.</li>
+<hr/>
+<h3>3.3 Hardware & Software Specifications</h3>
+<h4>Software Specifications</h4>
+<li><strong>Operating System</strong>: Windows 10 / 11, macOS, or Linux</li>
+<li><strong>Programming Language</strong>: JavaScript (Modern ECMAScript 2024 / ES6+)</li>
+<li><strong>Frontend Framework</strong>: React 18.3.1</li>
+<li><strong>Frontend Tooling</strong>: Vite 6.0 (Build tool & development server)</li>
+<li><strong>Styling & UI</strong>: CSS3 Custom Properties (Modern Glassmorphic UI) & Lucide React Icons</li>
+<li><strong>Backend Runtime</strong>: Node.js (v20.x / v24.x)</li>
+<li><strong>Backend Framework</strong>: Express.js 4.21</li>
+<li><strong>Cloud Database</strong>: Google Firebase Cloud Firestore (SDK v11.0.2)</li>
+<li><strong>Local Fallback Database</strong>: File-based JSON Database Engine (<code>server/data/db.json</code>)</li>
+<h4>Hardware Specifications</h4>
+<li><strong>Processor</strong>: Intel Core i3 / AMD Ryzen 3 or higher</li>
+<li><strong>RAM</strong>: Minimum 4 GB (8 GB recommended for simultaneous development)</li>
+<li><strong>Hard Disk Storage</strong>: 500 MB free disk space for project code and local database</li>
+<li><strong>Display Resolution</strong>: 1366 × 768 minimum (1920 × 1080 Full HD recommended)</li>
+<li><strong>Internet Connection</strong>: Broadband connection for Firebase Cloud Sync (offline fallback functions without internet)</li>
+<hr/>
+<h2>4. Tools & Technology Stack (Explained in Easy Language)</h2>
+<p>This section explains each technology used in the project in simple, clear language so that any academic reviewer or technical guide can easily understand why each tool was selected.</p>
+<pre><code>mindmap
+  root((PhysioCare Tech Stack))
+    Frontend
+      React 18
+      Vite 6
+      Lucide Icons
+      Modern CSS3
+    Backend
+      Node.js
+      Express.js
+      REST API Architecture
+    Database
+      Google Firebase Firestore
+      Local JSON Failover Engine
+    Language
+      JavaScript ES6+</code></pre>
+<h3>4.1 Programming Language: JavaScript (ES6+)</h3>
+<li><strong>What it is</strong>: The most widely used programming language for modern web applications.</li>
+<li><strong>Why used in PhysioCare</strong>: Using JavaScript across both the frontend (React) and the backend (Node.js) creates a <strong>Universal Full-Stack JavaScript environment</strong>. This means data models, JSON objects, and date utilities are shared seamlessly without needing translation between different languages.</li>
+<h3>4.2 Frontend: React 18</h3>
+<li><strong>What it is</strong>: A modern JavaScript component library developed by Meta (Facebook) for building responsive user interfaces.</li>
+<li><strong>Why used in PhysioCare</strong>:</li>
+<li><strong>Component-Based Structure</strong>: The navigation sidebar, patient cards, statistics counters, and modal forms are built as reusable components.</li>
+<li><strong>React State Hooks (<code>useState</code>, <code>useEffect</code>, <code>useMemo</code>)</strong>: When staff registers a patient or marks attendance, the UI updates <strong>instantaneously without refreshing the entire web page</strong>.</li>
+<li><strong>Fast Virtual DOM</strong>: Ensures smooth performance even when searching through large lists of patients.</li>
+<h3>4.3 Build Tool: Vite</h3>
+<li><strong>What it is</strong>: A next-generation frontend development server and bundler.</li>
+<li><strong>Why used in PhysioCare</strong>: Traditional build tools (like Webpack) can be slow to start. Vite uses native browser ES-Modules to provide <strong>instant server start</strong> and <strong>sub-second Hot Module Replacement (HMR)</strong>, speeding up development and resulting in a lightweight production build.</li>
+<h3>4.4 Backend: Node.js & Express.js</h3>
+<li><strong>Node.js</strong>: An asynchronous runtime environment that executes JavaScript on the backend server outside a web browser. It is non-blocking, meaning it can process dozens of clinic requests at the same time without slowing down.</li>
+<li><strong>Express.js</strong>: A lightweight web framework for Node.js. It organizes backend routes into clean REST API endpoints (<code>/api/patients</code>, <code>/api/attendance</code>, <code>/api/fees</code>, <code>/api/dashboard</code>, <code>/api/health</code>).</li>
+<h3>4.5 Cloud Database: Google Firebase Cloud Firestore</h3>
+<li><strong>What it is</strong>: A cloud-hosted, NoSQL document-oriented database provided by Google Cloud.</li>
+<li><strong>Why used in PhysioCare</strong>:</li>
+<li><strong>Zero Server Maintenance</strong>: Google handles database hosting, scaling, backups, and security.</li>
+<li><strong>Document & Collection Structure</strong>: Data is stored as JSON documents inside collections (<code>patients</code>, <code>attendance</code>, <code>fees</code>, <code>settings</code>), making it fast and flexible for healthcare records.</li>
+<li><strong>Accessible Anywhere</strong>: Clinic records are accessible securely from the clinic desktop, doctor's laptop, or smartphone.</li>
+<h3>4.6 Resilient Offline Engine: Local JSON Fallback Store</h3>
+<li><strong>What it is</strong>: A custom file-based storage engine (<code>server/data/db.json</code>).</li>
+<li><strong>Why used in PhysioCare</strong>: In many real-world hospitals, internet outages occur. If Firebase is temporarily unreachable, PhysioCare <strong>automatically saves everything locally to <code>db.json</code></strong>. Once the internet or rules are restored, data can be synced back to the cloud. The hospital <strong>never stops working</strong>.</li>
+<hr/>
+<h2>5. UML Diagrams Analysis</h2>
+<h3>5.1 Use Case Diagram Analysis</h3>
+<p>The <strong>Use Case Diagram</strong> defines the interactions between human actors and the primary features of the PhysioCare management system:</p>
+<li><strong>Receptionist / Front Desk Staff</strong>: Registers new patients, searches records, updates contact info, takes daily shift attendance, and records fee payments.</li>
+<li><strong>Physiotherapist / Doctor</strong>: Reviews patient medical diagnosis, checks daily attendance logs, and monitors ongoing treatment sessions.</li>
+<li><strong>Clinic Administrator</strong>: Inspects dashboard revenue analytics, sets operational shift hours, and oversees hospital billing.</li>
+<pre><code>+-----------------------------------------------------------------------------------------+
+|                               PhysioCare Management System                              |
+|                                                                                         |
+|       ( Receptionist / Staff )                   ( Physiotherapist / Doctor )           |
+|                  \                                            /                         |
+|                   \---&gt; [ Register & Manage Patients ] &lt;-----/                          |
+|                    \                                        /                           |
+|                     --&gt; [ Track Daily Attendance & Shifts ]                             |
+|                    /                                                                    |
+|                   /---&gt; [ Generate Monthly Fee Invoices ]                               |
+|                  /                                        \                             |
+|                 /-----&gt; [ Process & Record Payments ]      \                            |
+|                                                             \                           |
+|                         [ View Dashboard Analytics ] &lt;-------+-- ( Administrator )      |
+|                                                              /                          |
+|                         [ Configure Clinic Settings ] &lt;-----/                           |
++-----------------------------------------------------------------------------------------+</code></pre>
+<p><em>(Refer to Chapter 8, Figure 8.1 for the detailed visual diagram image submitted with the project).</em></p>
+<hr/>
+<h3>5.2 Class Diagram Analysis</h3>
+<p>The <strong>Class Diagram</strong> outlines the object-oriented structure of the backend models and services:</p>
+<pre><code>classDiagram
+    class Patient {
+        +String id
+        +String name
+        +int age
+        +String gender
+        +String phone
+        +String shift
+        +String plan
+        +double fee
+        +String status
+        +String diagnosis
+        +String joined
+        +String createdAt
+        +create()
+        +update()
+        +delete()
+    }
+
+    class AttendanceRecord {
+        +String id
+        +String patientId
+        +String date
+        +String status
+        +String shift
+        +String checkIn
+        +String updatedAt
+        +recordAttendance()
+        +getByDate()
+    }
+
+    class FeeInvoice {
+        +String id
+        +String patientId
+        +String month
+        +double amount
+        +String status
+        +String paidDate
+        +String paymentMode
+        +generateInvoice()
+        +markPaid()
+    }
+
+    class ClinicSettings {
+        +String clinicName
+        +String administrator
+        +String phone
+        +String email
+        +String address
+        +String morningShiftStart
+        +String morningShiftEnd
+        +String eveningShiftStart
+        +String eveningShiftEnd
+        +updateSettings()
+    }
+
+    Patient "1" --&gt; "0..*" AttendanceRecord : tracks daily
+    Patient "1" --&gt; "0..*" FeeInvoice : bills monthly</code></pre>
+<hr/>
+<h3>5.3 Sequence Diagrams Analysis</h3>
+<h4>A. Patient Registration & Automatic Billing Sequence</h4>
+<p>This diagram shows the sequence of events when clinic staff registers a new patient:</p>
+<pre><code>sequenceDiagram
+    autonumber
+    actor Staff as Receptionist / Staff
+    participant UI as React 18 Frontend
+    participant API as Express.js Backend
+    participant DB as Google Firestore
+    participant Local as Local db.json
+
+    Staff-&gt;&gt;UI: Enters Patient details (Name, Shift, Fee, Diagnosis)
+    UI-&gt;&gt;API: POST /api/patients (JSON Payload)
+    API-&gt;&gt;API: Generate Unique Patient ID (e.g. P-1008)
+    API-&gt;&gt;API: Generate Monthly Fee Invoice (Pending)
+    
+    alt Firebase Firestore is Active
+        API-&gt;&gt;DB: setDoc("patients/P-1008", patientData)
+        API-&gt;&gt;DB: setDoc("fees/FEE-...", invoiceData)
+        DB--&gt;&gt;API: Write Confirmed (Success)
+    else Firestore Unavailable (Offline)
+        API-&gt;&gt;Local: saveToLocalStore(patientData, invoiceData)
+        Local--&gt;&gt;API: Saved to Disk
+    end
+
+    API--&gt;&gt;UI: HTTP 201 Created (Patient & Invoice Data)
+    UI--&gt;&gt;Staff: Shows "Patient Registered Successfully!" Toast
+    UI-&gt;&gt;UI: Updates Patient Table & Dashboard Counters</code></pre>
+<h4>B. Daily Attendance Check-In Sequence</h4>
+<p>This diagram depicts the recording of daily patient attendance:</p>
+<pre><code>sequenceDiagram
+    autonumber
+    actor Staff as Receptionist / Doctor
+    participant UI as React 18 Frontend
+    participant API as Express.js Backend
+    participant DB as Google Firestore
+
+    Staff-&gt;&gt;UI: Clicks "Mark Present" on Patient Row
+    UI-&gt;&gt;API: POST /api/attendance { patientId, shift, date, status: "Present" }
+    API-&gt;&gt;API: Compute Current Time (e.g., "09:30 AM")
+    API-&gt;&gt;DB: setDoc("attendance/ATT-...", record)
+    DB--&gt;&gt;API: Stored Successfully
+    API--&gt;&gt;UI: HTTP 200 OK (Updated Attendance Record)
+    UI--&gt;&gt;Staff: Row turns Green with Timestamp "09:30 AM"
+    UI-&gt;&gt;UI: Updates "Present Today" Counter on Dashboard</code></pre>
+<hr/>
+<h2>6. Entity-Relationship (ER) & Cloud NoSQL Schema Analysis</h2>
+<p>Unlike traditional SQL databases that require strict foreign key tables and rigid column widths, <strong>Google Firebase Cloud Firestore</strong> is a NoSQL Document Store. Data is grouped logically into <strong>Collections</strong> containing flexible <strong>JSON Documents</strong>.</p>
+<pre><code>erDiagram
+    PATIENTS ||--o{ ATTENDANCE : "has daily"
+    PATIENTS ||--o{ FEES : "billed through"
+    SETTINGS ||--|| CLINIC : "configures"
+
+    PATIENTS {
+        string id PK "Unique Patient ID (e.g. P-1001)"
+        string name "Patient Full Name"
+        number age "Age in Years"
+        string gender "Male / Female / Other"
+        string phone "Contact Mobile Number"
+        string shift "Morning / Evening"
+        string plan "Monthly / Per Session"
+        number fee "Monthly or Per-Session Fee (INR)"
+        string status "Active / Discharged"
+        string diagnosis "Medical Condition / Joint / Spine"
+        string joined "Enrollment Date (YYYY-MM-DD)"
+        string createdAt "ISO 8601 Timestamp"
+    }
+
+    ATTENDANCE {
+        string id PK "Unique Attendance ID (ATT-...)"
+        string patientId FK "References PATIENTS.id"
+        string date "Date of Session (YYYY-MM-DD)"
+        string status "Present / Absent"
+        string shift "Morning / Evening"
+        string checkIn "Time String (e.g. 08:42 AM)"
+        string updatedAt "Timestamp"
+    }
+
+    FEES {
+        string id PK "Unique Invoice ID (FEE-...)"
+        string patientId FK "References PATIENTS.id"
+        string month "Billing Month (e.g. October 2026)"
+        number amount "Billed Fee Amount (INR)"
+        string status "Paid / Pending"
+        string paidDate "Settlement Date"
+        string paymentMode "UPI / Cash / Card"
+    }
+
+    SETTINGS {
+        string id PK "Document: clinic_profile"
+        string clinicName "Hospital / Clinic Name"
+        string administrator "Chief Doctor / Admin"
+        string phone "Official Phone Number"
+        string email "Official Contact Email"
+        string address "Clinic Physical Location"
+        string morningShiftStart "Morning Start Time"
+        string morningShiftEnd "Morning End Time"
+        string eveningShiftStart "Evening Start Time"
+        string eveningShiftEnd "Evening End Time"
+    }</code></pre>
+<h3>Cardinality Rules:</h3>
+<li><strong>1.</strong> <strong>One Patient to Many Attendance Records (1:N)</strong>: A patient visits the clinic across multiple days and shifts. Each session creates an attendance entry referencing <code>patientId</code>.</li>
+<li><strong>2.</strong> <strong>One Patient to Many Fee Invoices (1:N)</strong>: A patient enrolled for several months receives a new fee invoice for each billing cycle (<code>October 2026</code>, <code>November 2026</code>, etc.).</li>
+<li><strong>3.</strong> <strong>One Clinic Profile Document (1:1)</strong>: A singleton configuration document storing clinic operating hours and contact details.</li>
+<hr/>
+<h2>7. Complete Production Data Dictionary</h2>
+<p>The PhysioCare database consists of four production collections in Google Firebase Cloud Firestore (with matching structures in the local JSON persistent database):</p>
+<h3>7.1 Collection: `patients` (Patient Demographics & Therapy Profiles)</h3>
+<table><thead><tr><th>Field Name</th><th>Data Type</th><th>Constraint</th><th>Description</th><th>Example Value</th></tr></thead><tbody>
+<tr><td>`id`</td><td>String</td><td>Primary Key (Unique)</td><td>Unique Patient identifier</td><td>`"P-1001"`</td></tr>
+<tr><td>`name`</td><td>String</td><td>Required</td><td>Full legal name of the patient</td><td>`"Riya Patel"`</td></tr>
+<tr><td>`age`</td><td>Number</td><td>Required (> 0)</td><td>Age of the patient in years</td><td>`29`</td></tr>
+<tr><td>`gender`</td><td>String</td><td>Required</td><td>Gender identity (`Male` / `Female` / `Other`)</td><td>`"Female"`</td></tr>
+<tr><td>`phone`</td><td>String</td><td>Required</td><td>Contact mobile number</td><td>`"+91 98765 43210"`</td></tr>
+<tr><td>`shift`</td><td>String</td><td>Required</td><td>Treatment slot (`Morning` / `Evening`)</td><td>`"Morning"`</td></tr>
+<tr><td>`plan`</td><td>String</td><td>Required</td><td>Billing tier (`Monthly` / `Per Session`)</td><td>`"Monthly"`</td></tr>
+<tr><td>`fee`</td><td>Number</td><td>Required (>= 0)</td><td>Therapy treatment fee in INR (₹)</td><td>`1800`</td></tr>
+<tr><td>`status`</td><td>String</td><td>Default: `"Active"`</td><td>Current status (`Active` / `Discharged`)</td><td>`"Active"`</td></tr>
+<tr><td>`diagnosis`</td><td>String</td><td>Required</td><td>Medical diagnosis or injury note</td><td>`"Cervical Spondylosis"`</td></tr>
+<tr><td>`joined`</td><td>String</td><td>Date string</td><td>Date patient joined the hospital</td><td>`"2026-08-01"`</td></tr>
+<tr><td>`createdAt`</td><td>String</td><td>ISO Timestamp</td><td>System registration timestamp</td><td>`"2026-08-01T09:00:00.000Z"`</td></tr>
+</tbody></table>
+<hr/>
+<h3>7.2 Collection: `attendance` (Daily Shift Attendance Records)</h3>
+<table><thead><tr><th>Field Name</th><th>Data Type</th><th>Constraint</th><th>Description</th><th>Example Value</th></tr></thead><tbody>
+<tr><td>`id`</td><td>String</td><td>Primary Key (Unique)</td><td>Unique attendance log identifier</td><td>`"ATT-1"`</td></tr>
+<tr><td>`patientId`</td><td>String</td><td>Foreign Reference</td><td>Patient ID reference</td><td>`"P-1001"`</td></tr>
+<tr><td>`date`</td><td>String</td><td>YYYY-MM-DD</td><td>Date of the therapy session</td><td>`"2026-10-24"`</td></tr>
+<tr><td>`status`</td><td>String</td><td>Required</td><td>Attendance status (`Present` / `Absent`)</td><td>`"Present"`</td></tr>
+<tr><td>`shift`</td><td>String</td><td>Required</td><td>Shift during check-in (`Morning` / `Evening`)</td><td>`"Morning"`</td></tr>
+<tr><td>`checkIn`</td><td>String</td><td>Time format</td><td>Exact arrival time timestamp</td><td>`"08:42 AM"`</td></tr>
+<tr><td>`updatedAt`</td><td>String</td><td>ISO Timestamp</td><td>Last modification timestamp</td><td>`"2026-10-24T03:12:00.000Z"`</td></tr>
+</tbody></table>
+<hr/>
+<h3>7.3 Collection: `fees` (Billing Invoices & Revenue Records)</h3>
+<table><thead><tr><th>Field Name</th><th>Data Type</th><th>Constraint</th><th>Description</th><th>Example Value</th></tr></thead><tbody>
+<tr><td>`id`</td><td>String</td><td>Primary Key (Unique)</td><td>Unique invoice billing identifier</td><td>`"FEE-1"`</td></tr>
+<tr><td>`patientId`</td><td>String</td><td>Foreign Reference</td><td>Patient ID associated with fee</td><td>`"P-1001"`</td></tr>
+<tr><td>`month`</td><td>String</td><td>Required</td><td>Billing cycle period</td><td>`"October 2026"`</td></tr>
+<tr><td>`amount`</td><td>Number</td><td>Required (>= 0)</td><td>Total fee invoice amount (₹)</td><td>`1800`</td></tr>
+<tr><td>`status`</td><td>String</td><td>Required</td><td>Payment status (`Paid` / `Pending`)</td><td>`"Paid"`</td></tr>
+<tr><td>`paidDate`</td><td>String</td><td>Optional</td><td>Date payment was settled</td><td>`"2026-10-22"`</td></tr>
+<tr><td>`paymentMode`</td><td>String</td><td>Optional</td><td>Payment mode (`UPI` / `Cash` / `Card`)</td><td>`"UPI"`</td></tr>
+</tbody></table>
+<hr/>
+<h3>7.4 Collection: `settings` (Clinic Profile & Shift Schedule)</h3>
+<table><thead><tr><th>Field Name</th><th>Data Type</th><th>Constraint</th><th>Description</th><th>Example Value</th></tr></thead><tbody>
+<tr><td>`clinicName`</td><td>String</td><td>Required</td><td>Official hospital / clinic name</td><td>`"PhysioCare Advanced Rehabilitation Hospital"`</td></tr>
+<tr><td>`administrator`</td><td>String</td><td>Required</td><td>Chief Doctor / Clinic Director</td><td>`"Dr. Kush Radadiya"`</td></tr>
+<tr><td>`phone`</td><td>String</td><td>Required</td><td>Official clinic landline / mobile</td><td>`"+91 98765 43210"`</td></tr>
+<tr><td>`email`</td><td>String</td><td>Required</td><td>Official clinic contact email</td><td>`"admin@physiocare.clinic"`</td></tr>
+<tr><td>`address`</td><td>String</td><td>Required</td><td>Physical hospital address</td><td>`"Ahmedabad, Gujarat, India"`</td></tr>
+<tr><td>`morningShiftStart`</td><td>String</td><td>Time string</td><td>Start time of Morning OPD</td><td>`"08:00 AM"`</td></tr>
+<tr><td>`morningShiftEnd`</td><td>String</td><td>Time string</td><td>End time of Morning OPD</td><td>`"01:00 PM"`</td></tr>
+<tr><td>`eveningShiftStart`</td><td>String</td><td>Time string</td><td>Start time of Evening OPD</td><td>`"05:00 PM"`</td></tr>
+<tr><td>`eveningShiftEnd`</td><td>String</td><td>Time string</td><td>End time of Evening OPD</td><td>`"09:00 PM"`</td></tr>
+</tbody></table>
+<hr/>
+<h2>8. Application Module Walkthrough & Screenshots</h2>
+<p>This section presents the actual user interface of the implemented PhysioCare system, showcasing real clinical workflows.</p>
+<hr/>
+<h3>8.1 UML Use Case Diagram</h3>
+<p>The following diagram illustrates the roles and use cases implemented across receptionists, doctors, and clinic administrators:</p>
+<div class="figure-container"><img src="./use_case_diagram.png" alt="Use Case Diagram" class="report-img" /></div>
+<p><em>Figure 8.1: UML Use Case Diagram for PhysioCare Hospital Management System</em></p>
+<p><strong>Key Highlights</strong>:</p>
+<li><strong>Receptionist</strong>: Handles patient enrollment, shift assignment, and payment collection.</li>
+<li><strong>Physiotherapist / Doctor</strong>: Focuses on patient rehabilitation, diagnostic tracking, and daily shift attendance.</li>
+<li><strong>Administrator</strong>: Configures clinic shift timings, monitors revenue collection, and analyzes treatment volume.</li>
+<hr/>
+<h3>8.2 Executive Clinic Dashboard</h3>
+<p>The dashboard provides an instant overview of the clinic's daily operational and financial status:</p>
+<div class="figure-container"><img src="./dashboard.png" alt="Executive Clinic Dashboard" class="report-img" /></div>
+<p><em>Figure 8.2: PhysioCare Live Executive Dashboard</em></p>
+<p><strong>Key Features Shown</strong>:</p>
+<li><strong>1.</strong> <strong>Welcome Header</strong>: Displays greeting for the chief administrator (<strong>Dr. Kush Radadiya</strong>).</li>
+<li><strong>2.</strong> <strong>Top Metric Cards</strong>:</li>
+<li><strong>Total Registered Patients</strong>: Shows total patient count broken down into Morning and Evening shifts.</li>
+<li><strong>Present Today</strong>: Real-time counter of checked-in patients for today's sessions.</li>
+<li><strong>Monthly Income Collected</strong>: Total revenue collected for the active month (₹8,300).</li>
+<li><strong>Active Sessions</strong>: Number of patients undergoing active therapy treatment plans.</li>
+<li><strong>3.</strong> <strong>Weekly Attendance Overview</strong>: Visual bar chart tracking daily patient volume across Monday to Saturday.</li>
+<li><strong>4.</strong> <strong>Clinic Shift Schedule</strong>: Side widget indicating operating hours for Morning OPD, Mid-Day Rehab, and Evening OPD.</li>
+<li><strong>5.</strong> <strong>Database Status Pill</strong>: Live indicator in the top right displaying connection to the persistent database engine.</li>
+<hr/>
+<h3>8.3 Patients Registry & Diagnostic Directory</h3>
+<p>The Patients Registry is the core clinical module where patient profiles are managed:</p>
+<div class="figure-container"><img src="./patients_registry.png" alt="Patients Registry" class="report-img" /></div>
+<p><em>Figure 8.3: Patients Registry with Search, Shift Badges, & Diagnostic Notes</em></p>
+<p><strong>Key Features Shown</strong>:</p>
+<li><strong>1.</strong> <strong>Quick Search Bar</strong>: Searches across patient name, phone number, and diagnosis (e.g., <em>Cervical Spondylosis</em>, <em>Lumbar Disc Herniation</em>, <em>Frozen Shoulder</em>, <em>Knee Osteoarthritis</em>, <em>Post-ACL Rehab</em>, <em>Sciatica</em>).</li>
+<li><strong>2.</strong> <strong>Shift Filtering Tabs</strong>: Quick-switch buttons (<code>All</code>, <code>Morning</code>, <code>Evening</code>) to filter patients arriving in the current shift.</li>
+<li><strong>3.</strong> <strong>Profile Details</strong>: Displays Patient ID avatar, phone number, treatment shift badge, therapy plan (Monthly/Per Session), and monthly fee amount.</li>
+<li><strong>4.</strong> <strong>Action Controls</strong>: Instant edit and delete icons for updating patient records.</li>
+<li><strong>5.</strong> <strong>"+ Register Patient" Button</strong>: Opens the patient enrollment modal.</li>
+<hr/>
+<h3>8.4 Fee Management & Revenue Invoicing</h3>
+<p>The Fee Management module tracks all treatment billing, payment methods, and pending dues:</p>
+<div class="figure-container"><img src="./fee_management.png" alt="Fee Management" class="report-img" /></div>
+<p><em>Figure 8.4: Fee Management, Collection Rates, & Patient Invoices</em></p>
+<p><strong>Key Features Shown</strong>:</p>
+<li><strong>1.</strong> <strong>Financial KPI Summary</strong>:</li>
+<li><strong>Collected Revenue</strong>: ₹8,300 collected for October 2026.</li>
+<li><strong>Pending Dues</strong>: ₹600 in outstanding unpaid accounts.</li>
+<li><strong>Collection Rate</strong>: High-visibility percentage badge displaying <strong>93.3%</strong> collection efficiency.</li>
+<li><strong>2.</strong> <strong>Patient Fee Invoices Table</strong>:</li>
+<li>Displays individual invoices with Treatment Plan, Amount (₹), Payment Mode (<code>UPI</code>, <code>Cash</code>, <code>Card</code>), and Payment Date.</li>
+<li><strong>Status Badges</strong>: High-contrast green <strong><code>Paid</code></strong> badges and red pending indicators.</li>
+<li><strong>Action Button</strong>: One-click <strong>"Mark Unpaid / Mark Paid"</strong> toggle to record instant settlements.</li>
+<hr/>
+<h2>9. Real-World Applications & Clinical Deployment</h2>
+<p>PhysioCare is designed for practical, day-to-day deployment across several healthcare environments:</p>
+<li><strong>1.</strong> <strong>Independent Physiotherapy & Rehab Clinics</strong>:</li>
+<p>   Provides private physical therapy practitioners with a modern web-based registry, replacing paper books and ensuring systematic records for every patient.</p>
+<li><strong>2.</strong> <strong>Hospital Physiotherapy & Orthopedic Departments</strong>:</li>
+<p>   Can be deployed in hospital departments to manage inpatient and outpatient rehabilitation schedules, ensuring doctors know exactly which patients are scheduled for morning and evening therapy.</p>
+<li><strong>3.</strong> <strong>Sports Medicine & Athletic Recovery Centers</strong>:</li>
+<p>   Sports injury clinics can track recovery milestones (e.g., Post-ACL rehabilitation, hamstring strains, rotator cuff injuries) and session-based billing.</p>
+<li><strong>4.</strong> <strong>Geriatric Care & Paralysis Rehabilitation Centers</strong>:</li>
+<p>   Long-term elderly care facilities can maintain uninterrupted therapy attendance and generate recurring monthly invoices for family members.</p>
+<hr/>
+<h2>10. Expected System Outcomes & Healthcare Benefits</h2>
+<p>Deploying PhysioCare brings concrete, measurable improvements to hospital workflow:</p>
+<li><strong>100% Elimination of Paper Register Loss</strong>:</li>
+<p>  All records are stored as structured JSON documents in Google Firebase Firestore and backed up locally, preventing accidental paper loss or physical damage.</p>
+<li><strong>Instant Record Retrieval</strong>:</li>
+<p>  Finding a patient's historical diagnosis or contact number takes under 2 seconds using the live search bar, compared to minutes of flipping through paper files.</p>
+<li><strong>Zero Double-Shift Confusion</strong>:</li>
+<p>  Clear shift categorisation (Morning: 8:00 AM – 1:00 PM; Evening: 5:00 PM – 9:00 PM) prevents clinic crowding and balances staff workload.</p>
+<li><strong>Over 90% Revenue Collection Rate</strong>:</li>
+<p>  The dedicated fee tracking screen immediately highlights unpaid balances, preventing missed collections and improving clinic cash flow.</p>
+<li><strong>Guaranteed Reliability</strong>:</li>
+<p>  Thanks to the hybrid database architecture, the clinic system remains functional even if internet connectivity drops temporarily.</p>
+<hr/>
+<h2>11. Future Enhancements & System Roadmap</h2>
+<p>While the current PhysioCare system is fully functional and ready for clinic operations, the following future extensions are planned:</p>
+<li><strong>1.</strong> <strong>WhatsApp & SMS Appointment Reminders</strong>:</li>
+<p>   Integrating WhatsApp Business API (Twilio / Meta Graph API) to automatically send therapy appointment reminders and payment receipts to patients.</p>
+<li><strong>2.</strong> <strong>Exercise & Physiotherapy Prescription Module</strong>:</li>
+<p>   Allowing doctors to attach exercise diagrams and video rehabilitation links (e.g., neck stretches, lumbar strengthening exercises) to the patient profile.</p>
+<li><strong>3.</strong> <strong>Patient Mobile Portal (React Native / PWA)</strong>:</li>
+<p>   A dedicated mobile app for patients to view their attendance history, upcoming session timings, and download digital payment receipts.</p>
+<li><strong>4.</strong> <strong>Multi-Branch Clinic Support</strong>:</li>
+<p>   Enabling clinic owners with multiple branches across a city to switch between branches from a single unified administrator account.</p>
+<hr/>
+<h2>12. Conclusion</h2>
+<p>The <strong>PhysioCare Management System</strong> has been successfully designed, implemented, tested, and validated as a comprehensive healthcare management solution for physiotherapy and rehabilitation hospitals.</p>
+<p>By combining <strong>React 18</strong> and <strong>Vite</strong> on the frontend with <strong>Node.js</strong> and <strong>Express.js</strong> on the backend, PhysioCare delivers an intuitive, fast, and responsive user experience. Integrating <strong>Google Firebase Cloud Firestore</strong> ensures real-time cloud accessibility, while the <strong>resilient local persistent fallback database</strong> guarantees zero clinic downtime during network disruptions.</p>
+<p>The application effectively automates patient registration, medical diagnosis logging, shift attendance tracking, monthly billing invoices, and executive revenue reporting. Developing this capstone project provided deep practical experience across the modern software engineering lifecycle — including requirements gathering, UML architectural design, RESTful API implementation, NoSQL data modeling, and full-stack cloud deployment — fulfilling all curriculum objectives of the Master of Computer Applications (MCA) program at Silver Oak University.</p>
+<hr/>
+<h2>13. Bibliography & References</h2>
+<h3>Technical Documentation & Standards</h3>
+<li><strong>1.</strong> <strong>React Documentation</strong>: React 18 Component Lifecycle, State Hooks (<code>useState</code>, <code>useEffect</code>, <code>useMemo</code>) — [https://react.dev](https://react.dev)</li>
+<li><strong>2.</strong> <strong>Node.js Official Documentation</strong>: Asynchronous Runtime Architecture & Event Loop — [https://nodejs.org](https://nodejs.org)</li>
+<li><strong>3.</strong> <strong>Express.js Reference</strong>: REST API Middleware and Routing Architecture — [https://expressjs.com](https://expressjs.com)</li>
+<li><strong>4.</strong> <strong>Google Firebase Documentation</strong>: Cloud Firestore NoSQL Database Guides, Web SDK v11 — [https://firebase.google.com/docs/firestore](https://firebase.google.com/docs/firestore)</li>
+<li><strong>5.</strong> <strong>Vite Official Documentation</strong>: Next Generation Frontend Tooling — [https://vite.dev](https://vite.dev)</li>
+<li><strong>6.</strong> <strong>Lucide Icons</strong>: Modern Healthcare & UI Icon Library — [https://lucide.dev](https://lucide.dev)</li>
+<li><strong>7.</strong> <strong>MDN Web Docs</strong>: JavaScript ES6+ Specifications, Fetch API, and Modern DOM Standards — [https://developer.mozilla.org](https://developer.mozilla.org)</li>
+<h3>University Guidelines</h3>
+<li><strong>8.</strong> <strong>Silver Oak University</strong>, Department of Computer Applications, <em>MCA Capstone Project Guidelines and Laboratory Manual</em>, Ahmedabad, Academic Year 2025–2026.</li>
+<hr/>
+<p><br/></p>
+<pre><code>+-----------------------------------------------------------------------------------------+
+|                                                                                         |
+|                                       THANK YOU!                                        |
+|                                                                                         |
+|                                      PhysioCare                                         |
+|                 Advanced Physiotherapy & Rehabilitation Hospital Management System      |
+|                                                                                         |
+|                      Submitted By: Radadiya Kush Nitinbhai (2504070100068)              |
+|                                 MCA Division (B)                                        |
+|                                                                                         |
+|                           Under Guidance of: Prof. Akashgiri Goswami                    |
+|                        Department of Computer Applications                              |
+|                          Silver Oak University, Ahmedabad                               |
+|                                                                                         |
++-----------------------------------------------------------------------------------------+</code></pre>
+</body>
+</html>

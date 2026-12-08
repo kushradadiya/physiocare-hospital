@@ -1,0 +1,375 @@
+{
+  "patients": [
+    {
+      "id": "P-1011",
+      "name": "parth",
+      "age": 21,
+      "gender": "Male",
+      "phone": "967587654",
+      "shift": "Evening",
+      "plan": "Monthly",
+      "fee": 2000,
+      "status": "Active",
+      "diagnosis": "legament",
+      "joined": "2026-11-02",
+      "createdAt": "2026-11-02T07:07:52.003Z"
+    },
+    {
+      "id": "P-1010",
+      "name": "vaibhav",
+      "age": 25,
+      "gender": "Male",
+      "phone": "9876778986",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 5000,
+      "status": "Active",
+      "diagnosis": "legament ",
+      "joined": "2026-11-01",
+      "createdAt": "2026-11-01T18:59:14.558Z"
+    },
+    {
+      "id": "P-1009",
+      "name": "parth",
+      "age": 27,
+      "gender": "Male",
+      "phone": "8676546578",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 2000,
+      "status": "Active",
+      "diagnosis": "tissue damage",
+      "joined": "2026-10-24",
+      "createdAt": "2026-10-24T05:06:02.609Z"
+    },
+    {
+      "id": "P-1008",
+      "name": "gautam",
+      "age": 22,
+      "gender": "Male",
+      "phone": "1234567898",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 2000,
+      "status": "Active",
+      "diagnosis": "hand",
+      "joined": "2026-10-24",
+      "createdAt": "2026-10-24T04:22:52.336Z"
+    },
+    {
+      "id": "P-1007",
+      "name": "parth patel",
+      "age": 27,
+      "gender": "Male",
+      "phone": "9313025467",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 600,
+      "status": "Active",
+      "diagnosis": "leg",
+      "joined": "2026-10-24",
+      "createdAt": "2026-10-24T01:45:59.120Z"
+    },
+    {
+      "id": "P-1001",
+      "name": "Riya Patel",
+      "age": 29,
+      "gender": "Female",
+      "phone": "+91 98765 43210",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 1800,
+      "status": "Active",
+      "diagnosis": "Cervical Spondylosis",
+      "joined": "2026-08-01"
+    },
+    {
+      "id": "P-1002",
+      "name": "Harsh Shah",
+      "age": 41,
+      "gender": "Male",
+      "phone": "+91 98250 11452",
+      "shift": "Evening",
+      "plan": "Monthly",
+      "fee": 2200,
+      "status": "Active",
+      "diagnosis": "Lumbar Disc Herniation",
+      "joined": "2026-08-05"
+    },
+    {
+      "id": "P-1003",
+      "name": "Meera Joshi",
+      "age": 35,
+      "gender": "Female",
+      "phone": "+91 98980 67214",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 2000,
+      "status": "Active",
+      "diagnosis": "Frozen Shoulder",
+      "joined": "2026-08-10"
+    },
+    {
+      "id": "P-1004",
+      "name": "Kunal Desai",
+      "age": 52,
+      "gender": "Male",
+      "phone": "+91 97245 82910",
+      "shift": "Evening",
+      "plan": "Per Session",
+      "fee": 500,
+      "status": "Active",
+      "diagnosis": "Knee Osteoarthritis",
+      "joined": "2026-08-12"
+    },
+    {
+      "id": "P-1005",
+      "name": "Anjali Sharma",
+      "age": 26,
+      "gender": "Female",
+      "phone": "+91 99123 45678",
+      "shift": "Morning",
+      "plan": "Monthly",
+      "fee": 1800,
+      "status": "Active",
+      "diagnosis": "Post-ACL Rehab",
+      "joined": "2026-09-01"
+    },
+    {
+      "id": "P-1006",
+      "name": "Vikram Mehta",
+      "age": 48,
+      "gender": "Male",
+      "phone": "+91 98331 99882",
+      "shift": "Evening",
+      "plan": "Per Session",
+      "fee": 600,
+      "status": "Active",
+      "diagnosis": "Sciatica",
+      "joined": "2026-09-15"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "ATT-1793559471026-427",
+      "patientId": "P-1005",
+      "date": "2026-11-01",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "12:27 AM",
+      "updatedAt": "2026-11-01T18:57:51.026Z"
+    },
+    {
+      "id": "ATT-1793559469934-426",
+      "patientId": "P-1003",
+      "date": "2026-11-01",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "12:27 AM",
+      "updatedAt": "2026-11-01T18:57:49.934Z"
+    },
+    {
+      "id": "ATT-1793559468675-38",
+      "patientId": "P-1001",
+      "date": "2026-11-01",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "12:27 AM",
+      "updatedAt": "2026-11-01T18:57:48.675Z"
+    },
+    {
+      "id": "ATT-1793559467330-583",
+      "patientId": "P-1007",
+      "date": "2026-11-01",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "12:27 AM",
+      "updatedAt": "2026-11-01T18:57:47.330Z"
+    },
+    {
+      "id": "ATT-1793559466177-389",
+      "patientId": "P-1008",
+      "date": "2026-11-01",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "12:27 AM",
+      "updatedAt": "2026-11-01T18:57:46.176Z"
+    },
+    {
+      "id": "ATT-1793559463152-517",
+      "patientId": "P-1009",
+      "date": "2026-11-01",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "12:27 AM",
+      "updatedAt": "2026-11-01T18:57:43.152Z"
+    },
+    {
+      "id": "ATT-1792816709266-885",
+      "patientId": "P-1008",
+      "date": "2026-10-24",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "10:08 AM",
+      "updatedAt": "2026-10-24T04:38:34.415Z"
+    },
+    {
+      "id": "ATT-1",
+      "patientId": "P-1001",
+      "date": "2026-10-22",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "08:42 AM",
+      "updatedAt": "2026-10-22T14:04:19.731Z"
+    },
+    {
+      "id": "ATT-2",
+      "patientId": "P-1003",
+      "date": "2026-10-22",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "09:15 AM",
+      "updatedAt": "2026-10-22T14:04:19.731Z"
+    },
+    {
+      "id": "ATT-3",
+      "patientId": "P-1005",
+      "date": "2026-10-22",
+      "status": "Present",
+      "shift": "Morning",
+      "checkIn": "09:30 AM",
+      "updatedAt": "2026-10-22T14:04:19.731Z"
+    },
+    {
+      "id": "ATT-4",
+      "patientId": "P-1002",
+      "date": "2026-10-22",
+      "status": "Present",
+      "shift": "Evening",
+      "checkIn": "05:15 PM",
+      "updatedAt": "2026-10-22T14:04:19.731Z"
+    },
+    {
+      "id": "ATT-5",
+      "patientId": "P-1004",
+      "date": "2026-10-22",
+      "status": "Present",
+      "shift": "Evening",
+      "checkIn": "07:36 PM",
+      "updatedAt": "2026-10-22T14:06:14.706Z"
+    }
+  ],
+  "fees": [
+    {
+      "id": "FEE-1793603272003",
+      "patientId": "P-1011",
+      "month": "November 2026",
+      "amount": 2000,
+      "status": "Paid",
+      "paidDate": "2026-11-02",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-1793559554558",
+      "patientId": "P-1010",
+      "month": "November 2026",
+      "amount": 5000,
+      "status": "Paid",
+      "paidDate": "2026-11-02",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-1792818364078",
+      "patientId": "P-1009",
+      "month": "October 2026",
+      "amount": 2000,
+      "status": "Pending",
+      "paidDate": "",
+      "paymentMode": ""
+    },
+    {
+      "id": "FEE-1792815772336",
+      "patientId": "P-1008",
+      "month": "October 2026",
+      "amount": 2000,
+      "status": "Paid",
+      "paidDate": "2026-10-24",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-1792806359120",
+      "patientId": "P-1007",
+      "month": "October 2026",
+      "amount": 600,
+      "status": "Paid",
+      "paidDate": "2026-10-24",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-1",
+      "patientId": "P-1001",
+      "month": "October 2026",
+      "amount": 1800,
+      "status": "Paid",
+      "paidDate": "2026-10-22",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-2",
+      "patientId": "P-1002",
+      "month": "October 2026",
+      "amount": 2200,
+      "status": "Paid",
+      "paidDate": "2026-10-22",
+      "paymentMode": "Cash"
+    },
+    {
+      "id": "FEE-3",
+      "patientId": "P-1003",
+      "month": "October 2026",
+      "amount": 2000,
+      "status": "Paid",
+      "paidDate": "2026-10-22",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-4",
+      "patientId": "P-1004",
+      "month": "October 2026",
+      "amount": 500,
+      "status": "Paid",
+      "paidDate": "2026-10-22",
+      "paymentMode": "Card"
+    },
+    {
+      "id": "FEE-5",
+      "patientId": "P-1005",
+      "month": "October 2026",
+      "amount": 1800,
+      "status": "Paid",
+      "paidDate": "2026-10-22",
+      "paymentMode": "UPI"
+    },
+    {
+      "id": "FEE-6",
+      "patientId": "P-1006",
+      "month": "October 2026",
+      "amount": 600,
+      "status": "Paid",
+      "paidDate": "2026-10-24",
+      "paymentMode": "UPI"
+    }
+  ],
+  "settings": {
+    "clinicName": "PhysioCare Advanced Rehabilitation Hospital",
+    "administrator": "Dr. Kush Radadiya",
+    "phone": "+91 98765 43210",
+    "email": "admin@physiocare.clinic",
+    "address": "Ahmedabad, Gujarat, India",
+    "morningShiftStart": "08:00 AM",
+    "morningShiftEnd": "01:00 PM",
+    "eveningShiftStart": "05:00 PM",
+    "eveningShiftEnd": "09:00 PM",
+    "currency": "INR (₹)"
+  }
+}
